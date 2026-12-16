@@ -10,7 +10,7 @@ const server = http.createServer((req, res) => {
   res.writeHead(200, { "Content-Type": "application/json" });
   res.end(
     JSON.stringify({
-      message: "hello from sample-service again",
+      message: "hello from sample-service again, what?",
       node: process.version,
       time: new Date().toISOString(),
     })
